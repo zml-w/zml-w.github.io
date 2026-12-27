@@ -203,6 +203,17 @@
   color: #4caf50;
 }
 
+.plan-tags {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.plan-status.local {
+  background: rgba(139, 124, 246, 0.2);
+  color: #a29bfe;
+}
+
 .plan-desc {
   color: rgba(255, 255, 255, 0.7);
   font-size: 13px;

@@ -103,7 +103,10 @@ function About() {
               <li className="plan-item">
                 <div className="plan-header">
                   <strong>桌面宠物</strong>
-                  <span className="plan-status pending">待开发</span>
+                  <div className="plan-tags">
+                    <span className="plan-status local">本地独立实现</span>
+                    <span className="plan-status pending">半成品</span>
+                  </div>
                 </div>
                 <div className="plan-desc">可以跟着音乐跳舞，可以接入LLM模型进行智能交互</div>
                 <div className="plan-date">创建日期：2026-02-09</div>
@@ -119,7 +122,7 @@ function About() {
               <li className="plan-item">
                 <div className="plan-header">
                   <strong>定时爬虫</strong>
-                  <span className="plan-status pending">待开发</span>
+                  <span className="plan-status local">本地独立实现</span>
                 </div>
                 <div className="plan-desc">定时爬取新闻或其他数据信息</div>
                 <div className="plan-date">创建日期：2026-02-09</div>
@@ -140,6 +143,13 @@ function About() {
           {(() => {
             // 更新日志数据
             const changelogData = [
+              {
+                date: '2026-12-27',
+                version: '项目迁移',
+                items: [
+                  '此网站功能已迁移至本地项目，不再更新',
+                ],
+              },
               {
                 date: '2026-02-19',
                 version: '添加农历日历和节日显示',
